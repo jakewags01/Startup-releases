@@ -15,9 +15,15 @@ It is a single file for 64-bit Windows, with nothing to install. The app isn't s
 1. Open the app and press `S` for settings.
 2. On **Apps**, import what Windows already starts, or add apps yourself.
 3. On **Groups and keys**, tick your necessities and create groups with their own keys.
-4. On **General**, turn on **Open this when I sign in to Windows**.
+4. On **Sign-in**, turn on **Open this when I sign in to Windows**.
+5. On **Appearance**, choose a theme, color and icon.
 
 ## Updates
 
 The app checks this page when it opens and installs new versions itself. You can turn that off, or check by
 hand, in **Settings > General**.
+
+## Third-party software
+
+SVG pictures are read with [SharpVectors](https://github.com/ElinamLLC/SharpVectors). Its license is in
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
